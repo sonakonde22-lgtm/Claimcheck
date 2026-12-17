@@ -1,0 +1,5 @@
+batch,claims,psi_scores,unseen_word_share,new_speaker_share,alert
+normal week (test split),1262,0.012554168954942534,0.050078864353312304,0.1561014263074485,False
+new speakers only,197,0.2783998354458009,0.0703547805171377,1.0,True
+one topic: health-care,128,0.20766700612640937,0.035954168312919796,0.15625,False
+off-topic tech news,100,5.864668066981995,0.38,1.0,True

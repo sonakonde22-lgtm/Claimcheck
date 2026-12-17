@@ -1,0 +1,4 @@
+file,url,bytes,sha256
+train2.tsv,https://raw.githubusercontent.com/Tariq60/LIAR-PLUS/master/dataset/tsv/train2.tsv,6969842,63adafa9360f43788fb16499871ff7665143c554fc8a3cce1af846233ce53f07
+val2.tsv,https://raw.githubusercontent.com/Tariq60/LIAR-PLUS/master/dataset/tsv/val2.tsv,863858,45fac5748e2da08898a4fda0cb02e4c107990a0111b4a6c3aed1956b38a309a2
+test2.tsv,https://raw.githubusercontent.com/Tariq60/LIAR-PLUS/master/dataset/tsv/test2.tsv,869900,a374044e6f73700f749a1bdaf71174356e437c7e6f7ecd4feb52d2fa82820442

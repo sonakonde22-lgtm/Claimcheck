@@ -1,0 +1,17 @@
+digraph G {
+  rankdir=LR; nodesep=0.3; ranksep=0.45; pad=0.2;
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, color="#bbbbbb", fillcolor="#f7f7f7", margin="0.15,0.08"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#666666", fontcolor="#444444", arrowsize=0.7];
+  src [label="LIAR-PLUS\n(GitHub)", fillcolor="#e3eefc"];
+  prep [label="data_prep.py\ndownload, check, clean,\nspeaker track record"];
+  feat [label="features.py\ntext + metadata\n→ numbers"];
+  train [label="train.py\ncompare models,\ntest the best once"];
+  model [label="models/\nclaimcheck_model.joblib", shape=cylinder, fillcolor="#efe9fc"];
+  res [label="results/ · figures/\ntables and charts", shape=cylinder];
+  app [label="app.py\nweb app", fillcolor="#e0f6f0"];
+  api [label="api.py\nREST API", fillcolor="#e0f6f0"];
+  mon [label="monitor.py\ndrift + speed", fillcolor="#e0f6f0"];
+  user [label="Fact-checking\ndesk", shape=ellipse, fillcolor="#fde2cf"];
+  src -> prep [label="3 TSV files"]; prep -> feat [label="clean tables"]; feat -> train;
+  train -> model; train -> res; model -> app; model -> api; model -> mon; app -> user [label="ranked queue"];
+}

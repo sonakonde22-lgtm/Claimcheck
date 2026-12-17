@@ -1,0 +1,4 @@
+split,rows_raw,invalid_label,duplicate_id,missing_job,missing_state,missing_context,removed_repeats,rows_clean,share_likely_false
+train,10242,2,1,2899,2210,104,0,10240,0.438
+val,1284,0,0,345,279,12,7,1277,0.478
+test,1267,0,0,325,262,17,5,1262,0.437

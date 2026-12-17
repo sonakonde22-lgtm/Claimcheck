@@ -1,0 +1,13 @@
+# downloaded and generated files (recreated by: python run_pipeline.py)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+mlflow.db
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+mlruns/
