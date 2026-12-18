@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | Author | Sona Tumkur Nataraju (Student ID: GH1050773) |
-| Repository | https://github.com/sonakonde22-lgtm/claimcheck |
-| Video demonstration | `<VIDEO LINK>` |
+| Repository | https://github.com/sonakonde22-lgtm/Claimcheck |
+| Video demonstration | `https://drive.google.com/file/d/1SnFeTSAdKQAOzFEcGDyukoJ9ZEPqJzEg/view?usp=sharing ' |
 | Dataset | LIAR-PLUS (Alhindi et al., 2018): https://raw.githubusercontent.com/Tariq60/LIAR-PLUS/master/dataset/tsv/train2.tsv (also `val2.tsv`, `test2.tsv`) |
 
 ## What it does
